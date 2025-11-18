@@ -1,55 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Simple Recipe Website</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eluja Nepal — Portfolio</title>
+
+  <!-- Connect CSS file -->
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header>
-        <h1>My Recipe Website</h1>
-        <p>Welcome to my simple recipe page!</p>
-    </header>
+  <main>
 
-    <nav>
-        <a href="#">Home</a> |
-        <a href="#">Recipes</a> |
-        <a href="#">About</a>
-    </nav>
+    <!-- About Section -->
+    <section id="about" class="about container">
+      <h2>About</h2>
+      <div class="about-text">
+        <p>My name is Eluja Nepal, and I am originally from Jhapa, Nepal. I am currently pursuing my bachelor’s degree at Herald College. While my permanent residence is in Jhapa, I am temporarily living in Kamalpokhari for my studies. I am motivated, focused, and committed to building a strong academic and professional future.</p>
+        <ul class="skills">
+        </ul>
+      </div>
 
-    <main>
-        <article>
-            <section>
-                <h2>Chocolate Chip Cookies</h2>
-                <p>A simple and tasty cookie recipe.</p>
-            </section>
+      <div class="about-photo">
+        <img src="me.jpg" alt="Eluja">
+      </div>
+    </section>
 
-            <section>
-                <h3>Ingredients</h3>
-                <ul>
-                    <li>1 cup butter</li>
-                    <li>1 cup sugar</li>
-                    <li>2 cups flour</li>
-                    <li>1 cup chocolate chips</li>
-                </ul>
-            </section>
+    <!-- Projects Section -->
+    <section id="projects" class="projects container">
+      <h2>Projects</h2>
 
-            <section>
-                <h3>Instructions</h3>
-                <ol>
-                    <li>Preheat oven to 350°F (175°C).</li>
-                    <li>Mix butter and sugar together.</li>
-                    <li>Add flour and chocolate chips.</li>
-                    <li>Bake for 10–12 minutes.</li>
-                </ol>
-            </section>
+      <div class="projects-grid">
+
+        <article class="project">
+          <img src="project.jpg" alt="Project 1 screenshot">
+          <h3>Project Title</h3>
+          <p class="project-desc">This was a group project of me and my friend </p>
+          <p class="project-links"><a href="#">Live</a> • <a href="#">Source</a></p>
         </article>
-    </main>
 
-    <footer>
-        <p>&copy; 2025 My Recipe Website</p>
-    </footer>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <p>If you'd like to work together, email me at 
+        <a href="mailto:your.email@example.com">elujanepal2@gmail.com</a>
+        or fill the simple form below.
+      </p>
+
+      <form class="contact-form" action="#" onsubmit="alert('elujanepal2@gmail.com'); return false;">
+        <label>
+          Name
+          <input type="text" name="name" required>
+        </label>
+
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+
+        <label>
+          Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+
+        <button type="submit" class="btn">Send message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Eluja Nepal — Built with ❤️</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 
 </body>
 </html>
